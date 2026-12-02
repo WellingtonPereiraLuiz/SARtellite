@@ -19,7 +19,7 @@ on:
   workflow_dispatch: # botão "Run workflow" para rodar na hora
   push:
     branches: [main]
-    paths: ["src/**", "public/**", "index.html", "package.json", "vite.config.ts"]
+    paths: ["src/**", "public/**", "index.html", "package.json", "vite.config.ts", ".github/workflows/**"]
 
 permissions:
   contents: write
